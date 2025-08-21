@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/API_DATE/API_DATE.iml" filepath="$PROJECT_DIR$/API_DATE/API_DATE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/COMPLETABLEFUTURE/COMPLETABLEFUTURE.iml" filepath="$PROJECT_DIR$/COMPLETABLEFUTURE/COMPLETABLEFUTURE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DEFAULT_STATIC/DEFAULT_STATIC.iml" filepath="$PROJECT_DIR$/DEFAULT_STATIC/DEFAULT_STATIC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JAVA11/JAVA11.iml" filepath="$PROJECT_DIR$/JAVA11/JAVA11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LAMBDA/LAMBDA.iml" filepath="$PROJECT_DIR$/LAMBDA/LAMBDA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LAMBDA2/LAMBDA2.iml" filepath="$PROJECT_DIR$/LAMBDA2/LAMBDA2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OPTIONAL/OPTIONAL.iml" filepath="$PROJECT_DIR$/OPTIONAL/OPTIONAL.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OPTIONAL2/OPTIONAL2.iml" filepath="$PROJECT_DIR$/OPTIONAL2/OPTIONAL2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/STREAMS/STREAMS.iml" filepath="$PROJECT_DIR$/STREAMS/STREAMS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/STREAMS2/STREAMS2.iml" filepath="$PROJECT_DIR$/STREAMS2/STREAMS2.iml" />
+    </modules>
+  </component>
+</project>
